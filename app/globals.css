@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Sab theme er jonno dark color palette set kora holo */
+:root {
+  --color-primary: 32 82 149;
+  /* #205295 */
+  --color-primary-dark: 20 66 114;
+  /* #144272 */
+  --color-accent: 44 116 179;
+  /* #2C74B3 */
+  --color-background: 10 38 71;
+  /* #0A2647 - Dark Mode BG */
+  --color-text: 226 232 240;
+  /* slate-200 for dark mode */
+  --color-text-muted: 148 163 184;
+  /* slate-400 for dark mode */
+}
+
+.dark {
+  --color-primary: 32 82 149;
+  --color-primary-dark: 20 66 114;
+  --color-accent: 44 116 179;
+  --color-background: 10 38 71;
+  /* #0A2647 - Dark Mode BG */
+  --color-text: 226 232 240;
+  /* slate-200 for dark mode */
+  --color-text-muted: 148 163 184;
+  /* slate-400 for dark mode */
+}
+
+/* body te ebar ei variable gulo bebohar kora hobe */
+body {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-text));
+  transition: background-color 0.3s, color 0.3s;
+}
