@@ -1,14 +1,23 @@
-# 🏫 School Management System - Client Frontend
+<div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-15.5.4-black?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-19.1.0-61DAFB?style=for-the-badge&logo=react)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.23-black?style=for-the-badge&logo=framer)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+<img src="docs/images/cover.webp" width="100%" alt="School Management cover with a sample of its code">
 
-A modern, responsive, and internationalized School Management System web application built with **Next.js 15 (App Router)**, **React 19**, and **Tailwind CSS**. It provides an intuitive interface for School Administrators, Teachers, Students, and Guardians.
+# School Management
+
+**One app in Bangla and English for admins, teachers, students and guardians**
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion">
+
+<a href="https://github.com/imamhossenbu/school-server"><b>school-server</b></a>
+
+</div>
 
 ---
+
+A modern, responsive, and internationalized School Management System web application built with **Next.js 15 (App Router)**, **React 19**, and **Tailwind CSS**. It provides an intuitive interface for School Administrators, Teachers, Students, and Guardians.
 
 ## 📑 Table of Contents
 - [✨ Key Features](#-key-features)
@@ -121,7 +130,7 @@ client/
 ### Prerequisites
 - Node.js: **v18.x or higher** (v20+ recommended)
 - npm, yarn, or pnpm
-- Running backend server ([School Management Server](../server))
+- Running backend server ([School Management Server](https://github.com/imamhossenbu/school-server))
 
 ### Installation & Setup
 
